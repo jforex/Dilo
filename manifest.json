@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Silo",
+  "version": "1.0.0",
+  "description": "A simple Chrome extension that captures the current page context for MemoryTrace.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "web_accessible_resources": [
+    {
+      "resources": ["history/history.html", "history/history.css", "history/history.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Silo",
+    "default_popup": "popup/popup.html"
+  }
+}

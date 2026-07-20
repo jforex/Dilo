@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MemoryTrace History</title>
+    <link rel="stylesheet" href="history.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>MemoryTrace</h1>
+        <p>Search your captured memories.</p>
+      </header>
+
+      <section class="controls">
+        <input id="searchInput" type="text" placeholder="Search by title, text, or alt text" />
+        <button id="clearButton">Clear</button>
+      </section>
+
+      <section class="filters">
+        <label><input type="checkbox" id="bookmarkedOnly" /> Show bookmarked only</label>
+      </section>
+
+      <section class="actions">
+        <button id="exportButton">Export Memories</button>
+        <button id="importButton">Import Memories</button>
+      </section>
+
+      <section id="insights" class="insights"></section>
+
+      <input id="importInput" type="file" accept="application/json" hidden />
+
+      <section id="results" class="results"></section>
+    </div>
+
+    <script src="history.js"></script>
+  </body>
+</html>

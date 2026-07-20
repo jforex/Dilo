@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silo</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Silo</h1>
+      <p>Capture the current page into MemoryTrace.</p>
+      <button id="captureButton">Capture Current Page</button>
+      <button id="historyButton" class="secondary">Open Memory History</button>
+
+      <div class="search-block">
+        <input id="memoryQuery" type="text" placeholder="Search your memories" />
+        <button id="searchButton" class="secondary">Search</button>
+      </div>
+
+      <div class="assistant-block">
+        <input id="assistantQuery" type="text" placeholder="Ask about a memory, e.g. where did I see that image?" />
+        <button id="assistantButton" class="secondary">Ask Memory</button>
+      </div>
+      <div id="assistantAnswer" class="assistant-answer"></div>
+
+      <div id="memorySummary" class="memory-summary"></div>
+      <div id="recentCaptures" class="recent-captures"></div>
+      <div id="memoryResults" class="memory-results"></div>
+
+      <div id="status" class="status" aria-live="polite">Waiting for a capture.</div>
+      <pre id="output"></pre>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

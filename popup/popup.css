@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f6f7fb;
+  color: #1f2937;
+}
+
+.container {
+  width: 360px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button.secondary {
+  background: #111827;
+}
+
+button.secondary:hover {
+  background: #374151;
+}
+
+.search-block {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 8px;
+}
+
+.search-block input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.assistant-block {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 6px;
+}
+
+.assistant-block input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.assistant-answer {
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.assistant-summary {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.memory-summary {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  font-size: 12px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+.recent-captures {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.recent-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  background: white;
+  text-align: left;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.recent-item:hover {
+  border-color: #2563eb;
+}
+
+.recent-item strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.recent-item span {
+  display: block;
+  color: #6b7280;
+}
+
+.memory-results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.memory-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  background: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.memory-card:hover {
+  border-color: #2563eb;
+}
+
+.memory-card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.memory-card span {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.status {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+pre {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #111827;
+  color: #f9fafb;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 280px;
+  overflow: auto;
+  font-size: 12px;
+}
